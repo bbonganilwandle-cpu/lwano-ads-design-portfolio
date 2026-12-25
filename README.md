@@ -25,3 +25,12 @@ To create attractive, high-quality packaging that communicates freshness, qualit
 Designer
 
 LWANO ADS / BONGANI SIZIBA
+---
+
+## PACKAGING DESIGN SHOWCASE
+
+### Front Packaging
+![Lwano Peanuts Front](LWANO%20PEANUTS%20THE%20TASTE%20OF%20NATURAL%20GOODNESS.png)
+
+### Back Packaging
+![Lwano Peanuts Back](LWANO%20PEANUTS%20BACK%20PACKAGING.png) 
